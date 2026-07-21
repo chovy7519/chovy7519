@@ -18,7 +18,7 @@ I focus on turning real professional scenes into usable AI tools: from urban pla
 
 | Project | What it demonstrates | Status |
 | --- | --- | --- |
-| [UrbanAI-Kit](https://github.com/chovy7519/try1.0) | AI tool suite for urban planning workflows: data access, format conversion, AIGC generation, and RAG-based professional Q&A | Internal deployment / public case study |
+| [UrbanAI-Kit](https://github.com/chovy7519/urban-ai-kit) | AI tool suite for urban planning workflows: data access, format conversion, AIGC generation, and RAG-based professional Q&A | Internal deployment / public case study |
 | [Photo Geolocator](https://github.com/chovy7519/photo-geolocator) | A desktop-friendly tool for extracting GPS metadata from fieldwork photos and visualizing them on Tianditu maps | Working app prototype |
 | [Art Viewing Taste Profile](https://github.com/chovy7519/art-viewing-taste-profile) | Agent workflow for exhibition photo recognition, evidence-based aesthetic judgment, and taste profile generation | Skill-first prototype |
 | [Vestige AI Wardrobe](https://github.com/chovy7519/vestige-ai-wardrobe) | Mobile product prototype for AI-assisted wardrobe asset management and outfit reuse | High-fidelity frontend prototype |
