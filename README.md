@@ -4,7 +4,7 @@ AI Product Designer / AI Native Product Manager, with a background in urban desi
 
 I focus on turning real professional scenes into usable AI tools: from urban planning workflows, exhibition photo analysis, wardrobe management, to agent-based design and evaluation systems.
 
-中文简介：谢菲尔德大学城市设计硕士，同济设计集团 AI 专班核心成员。关注 AI 产品设计、AIGC、Agent、RAG 知识库与 AI Coding，擅长把专业业务场景拆解为产品功能，并快速做成可体验的原型。
+中文简介：谢菲尔德大学城市设计硕士，AIGC美术设计师，同济设计集团 AI 专班核心成员。关注 AI 产品设计、AIGC、Agent、RAG 知识库与 AI Coding，擅长把专业业务场景拆解为产品功能，并快速做成可体验的原型。
 
 ## Current Focus
 
