@@ -1,67 +1,65 @@
 # Hi, I'm Chovy
 
-AI Product Designer / AI Native Product Manager, with a background in urban design, AIGC workflows, AI coding, and product prototyping.
+AI Product Designer / AI Native Product Manager, with a background in urban design (MSc, University of Sheffield), AIGC art design, AI coding, and interactive 3D prototyping.
 
-I focus on turning real professional scenes into usable AI tools: from urban planning workflows, exhibition photo analysis, wardrobe management, to agent-based design and evaluation systems.
+I focus on turning complex real-world workflows—especially in **urban/spatial design**, **creative tools**, and **multimodal AI**—into runnable, reviewable, and trustworthy prototypes.
 
-中文简介：谢菲尔德大学城市设计硕士，AIGC美术设计师，同济设计集团 AI 专班核心成员。关注 AI 产品设计、AIGC、Agent、RAG 知识库与 AI Coding，擅长把专业业务场景拆解为产品功能，并快速做成可体验的原型。
+**中文简介**：谢菲尔德大学城市设计硕士，AIGC 美术设计师，同济设计集团 AI 专班核心成员。聚焦 AI 产品设计、空间智能（Spatial Intelligence）、Agent Workflow 与 AI Coding，擅长把专业业务场景拆解为可验证的产品原型。
 
-## Current Focus
+---
 
-- AI native product design for professional workflows
-- AIGC and agent workflows for design, exhibition, and personal tools
-- AI coding prototypes with clear product logic and interaction structure
-- RAG / API-based knowledge tools for domain-specific work
-- Visual interaction design with a product-first mindset
+## Featured Projects (Public)
 
-## Featured Projects
-
-| Project | What it demonstrates | Status |
+| Project | What it demonstrates | Stack / Type |
 | --- | --- | --- |
-| [UrbanAI-Kit](https://github.com/chovy7519/urban-ai-kit) | AI tool suite for urban planning workflows: data access, format conversion, AIGC generation, and RAG-based professional Q&A | Internal deployment / public case study |
-| [Photo Geolocator](https://github.com/chovy7519/photo-geolocator) | A desktop-friendly tool for extracting GPS metadata from fieldwork photos and visualizing them on Tianditu maps | Working app prototype |
-| [Art Viewing Taste Profile](https://github.com/chovy7519/art-viewing-taste-profile) | Agent workflow for exhibition photo recognition, evidence-based aesthetic judgment, and taste profile generation | Skill-first prototype |
-| [Vestige AI Wardrobe](https://github.com/chovy7519/vestige-ai-wardrobe) | Mobile product prototype for AI-assisted wardrobe asset management and outfit reuse | High-fidelity frontend prototype |
-| [Art Gallery App UI](https://github.com/chovy7519/art-gallery-app-UI) | Visual and interaction prototype for art browsing, image memory, and gallery-style interfaces | UI prototype |
-| [Stone Skip Odyssey](https://github.com/chovy7519/stone-skip-odyssey) | Canvas-based game demo exploring interaction feel, camera feedback, and lightweight gameplay loops | Game prototype |
+| [PCG City Explainer](https://github.com/chovy7519/pcg-city-explainer) | 3D tilt-shift procedural city sandbox with vertical exploded-layer storytelling & 60fps MP4 export (MIT) | JavaScript · WebGL · Agent Skill |
+| [WorldCraft (hy4)](https://github.com/chovy7519/worldcraft-hy4) | Natural-language procedural 3D city-block editor (next-gen iteration over [worldcraft](https://github.com/chovy7519/worldcraft)) | TypeScript · Three.js · PCG |
+| [Cinematic Lingo](https://github.com/chovy7519/cinematic-lingo) | Interactive visual dictionary of film camera language with a live camera lab (V0.4 editorial UI merged) | JavaScript · Interactive Web |
+| [UrbanAI-Kit](https://github.com/chovy7519/urban-ai-kit) | AI tool suite for urban planning workflows: OSM/DXF conversion, POI access, AIGC generation & Q&A | HTML · Python · GIS/CAD |
+| [UI Style Gallery](https://github.com/chovy7519/ui-style-gallery) | Interactive showcase of 21 distinct UI visual styles (Glassmorphism, Brutalism, Y2K, Guochao, etc.) | HTML · CSS · Design Systems |
+| [Cover Studio](https://github.com/chovy7519/cover-studio) | Zero-dependency Canvas studio for exporting 3:4 / 9:16 / 16:9 game & social covers | JavaScript · HTML5 Canvas |
 
-## Product Direction
+## More Public Works & Tools
 
-I am especially interested in products that connect AI capability with real user workflows:
+| Category | Project | Description |
+| --- | --- | --- |
+| **3D / Creative Tech** | [Shengxi Miniature Map](https://github.com/chovy7519/shengxi-miniature-map) | Deterministic Three.js miniature city map with material batching |
+| **3D / Creative Tech** | [Cozy Island Three.js](https://github.com/chovy7519/cozy-island-threejs) | Stylized low-poly island scene study with procedural lighting |
+| **GIS / Fieldwork** | [Photo Geolocator](https://github.com/chovy7519/photo-geolocator) | Batch EXIF/GPS photo locator on Tianditu maps for urban fieldwork |
+| **AI Evaluation** | [Prompt Bench](https://github.com/chovy7519/prompt-bench) | Prompt comparison workspace ([Live Demo](https://chovy7519.github.io/prompt-bench/)) |
+| **UI Prototype** | [Art Gallery App UI](https://github.com/chovy7519/art-gallery-app-UI) | Gallery browsing and image-memory mobile UI prototype |
 
-- From vague needs to product structure
-- From expert knowledge to usable interfaces
-- From AI model output to editable, reviewable, trustworthy workflows
-- From visual design ideas to runnable prototypes
+## Agent Skills & Workflows (Public)
 
-My preferred roles are:
+- [pcg-city-explainer](https://github.com/chovy7519/pcg-city-explainer) — Procedural 3D city visualization & explainer video Agent Skill
+- [endfield-city-ao-archive](https://github.com/chovy7519/endfield-city-ao-archive) — AO architectural archive image generation Skill with computational-vision graphics
+- [art-viewing-taste-profile](https://github.com/chovy7519/art-viewing-taste-profile) — Exhibition photo recognition & evidence-based aesthetic taste profile workflow
 
-- AI Product Designer
-- AI Native Product Manager
-- AIGC Product Manager
-- Agent Product Manager
-- AI Design / Innovation Designer
+> Selected additional prototypes (AI wardrobe assistant, local context/memory ledger, Web 3D urban workbench, Godot/3D game experiments) are currently maintained in private repositories; case studies are available upon request during interviews.
+
+---
+
+## Focus & Target Roles
+
+- **AI Product Designer / AI Native Product Manager**
+- **AIGC Product Manager / Agent Product Manager**
+- **Spatial Intelligence / Creative Tools Product Designer**
+
+Currently open to opportunities in **Shanghai, Suzhou, and Hangzhou**.
 
 ## Toolbox
 
 ```text
-AI / Agent: Codex, Claude Code, Gemini, RunningHub, prompt workflows, RAG concepts
-Product: user scenario mapping, workflow design, MVP scoping, prototype definition
-Frontend: HTML, CSS, JavaScript, React, Next.js, TypeScript, Vite, Tailwind CSS
-Design: Photoshop, Illustrator, InDesign, SketchUp, GIS, urban design methods
-Domain: urban planning, exhibition experience, visual judgment, personal knowledge tools
+AI / Agent : Codex, Claude Code, Gemini, Agent Skills, Prompt Workflows, RAG, Structured Tool Calling
+Product    : Scenario Mapping, Workflow Design, MVP Scoping, Review & Trust Boundaries
+Frontend   : TypeScript, JavaScript, React, Next.js, Vite, Tailwind CSS, Three.js / WebGL2, HTML5 Canvas
+Design     : Urban Design, GIS/CAD, Rhino/SketchUp, Photoshop, Illustrator, InDesign
 ```
 
 ## How I Build
 
 1. Start from a real workflow or repeated pain point.
-2. Define the user, task, input, output, and trust boundary.
-3. Build a small prototype with AI coding and fast UI iteration.
-4. Add guardrails: confidence, user correction, review steps, and privacy boundaries.
-5. Turn the prototype into a case study that others can understand and evaluate.
-
-## Looking For
-
-I am currently exploring AI product / AI design opportunities in Shanghai, Suzhou, and Hangzhou.
-
-I am especially drawn to teams building AI tools, creative workflows, agent products, multimodal applications, and AI-native interfaces.
+2. Separate deterministic computation from LLM reasoning and define clear trust boundaries.
+3. Ship a small, runnable prototype through fast AI-assisted iteration.
+4. Add verification: tests, human review steps, constraints, and visual evidence.
+5. Distill working prototypes into reusable case studies and skills.
