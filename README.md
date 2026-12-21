@@ -14,9 +14,9 @@ I focus on turning complex real-world workflows—especially in **spatial intell
 | --- | --- | --- |
 | [UDS](https://github.com/chovy7519/UDS) | Web 3D urban spatial workbench with in-browser DWG parsing and interactive planning sandbox (desensitized demo dataset) | TypeScript · Three.js · Vite |
 | [Logistics Platform](https://github.com/chovy7519/logistics-platform) | Urban logistics network calculation & visualization platform: editable baseline, road-graph siting & scenario simulator | TypeScript · GIS · [Live Demo](https://city-logistics-platform.app.workbuddy.host/) |
-| **Terra Atlas** *(Private source)* | Grand strategy sandbox combining GDD, Web 3D Core Circle MVP, PCG pipeline, and Godot project | TypeScript · Three.js · Godot · PCG |
+| [Terra Atlas](https://github.com/chovy7519/terra-atlas-showcase) *(Showcase)* | Grand strategy sandbox combining GDD, Web 3D Core Circle MVP, PCG pipeline, and Godot project *(source private)* | [Showcase](https://github.com/chovy7519/terra-atlas-showcase) · Three.js · Godot |
 | [Nordic Winter Archipelago](https://github.com/chovy7519/nordic-winter-archipelago) | Stylized Nordic winter archipelago 3D town built with deterministic PCG, lighting moods, and interactive field journal | JavaScript · Three.js · Vite |
-| [Tennis 3D Master](https://tennis-3d-master.vercel.app) *(Private source)* | High-frame-rate WebGL 3D tennis game with custom kinematics physics, 52-week tour loop & procedural Web Audio | TypeScript · Three.js · [Live Demo](https://tennis-3d-master.vercel.app) |
+| [Tennis 3D Master](https://github.com/chovy7519/tennis-3d-master-showcase) *(Showcase)* | High-frame-rate WebGL 3D tennis game with custom kinematics physics, 52-week tour loop & procedural Web Audio *(source private)* | [Showcase](https://github.com/chovy7519/tennis-3d-master-showcase) · [Live Demo](https://tennis-3d-master.vercel.app) |
 | [Huajian Memory Garden](https://github.com/chovy7519/huajian-memory-garden) | Rotatable Chinese miniature garden 3D interactive space for planting words, photos & moods inside flowers | JavaScript · Three.js · [Releases](https://github.com/chovy7519/huajian-memory-garden/releases) |
 
 ## More Public Projects & Tools
