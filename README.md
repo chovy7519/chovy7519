@@ -8,18 +8,18 @@ I focus on turning complex real-world workflows—especially in **spatial intell
 
 ---
 
-## Featured Flagship Projects
+## Featured Flagship Projects *(Showcases — source repos private)*
 
-| Project | What it demonstrates | Stack / Demo |
+| Project | What it demonstrates | Stack / Links |
 | --- | --- | --- |
-| [UDS](https://github.com/chovy7519/UDS) | Web 3D urban spatial workbench with in-browser DWG parsing and interactive planning sandbox (desensitized demo dataset) | TypeScript · Three.js · Vite |
-| [Logistics Platform](https://github.com/chovy7519/logistics-platform) | Urban logistics network calculation & visualization platform: editable baseline, road-graph siting & scenario simulator | TypeScript · GIS · [Live Demo](https://city-logistics-platform.app.workbuddy.host/) |
-| [Terra Atlas](https://github.com/chovy7519/terra-atlas-showcase) *(Showcase)* | Grand strategy sandbox combining GDD, Web 3D Core Circle MVP, PCG pipeline, and Godot project *(source private)* | [Showcase](https://github.com/chovy7519/terra-atlas-showcase) · Three.js · Godot |
-| [Nordic Winter Archipelago](https://github.com/chovy7519/nordic-winter-archipelago) | Stylized Nordic winter archipelago 3D town built with deterministic PCG, lighting moods, and interactive field journal | JavaScript · Three.js · Vite |
-| [Tennis 3D Master](https://github.com/chovy7519/tennis-3d-master-showcase) *(Showcase)* | High-frame-rate WebGL 3D tennis game with custom kinematics physics, 52-week tour loop & procedural Web Audio *(source private)* | [Showcase](https://github.com/chovy7519/tennis-3d-master-showcase) · [Live Demo](https://tennis-3d-master.vercel.app) |
-| [Huajian Memory Garden](https://github.com/chovy7519/huajian-memory-garden) | Rotatable Chinese miniature garden 3D interactive space for planting words, photos & moods inside flowers | JavaScript · Three.js · [Releases](https://github.com/chovy7519/huajian-memory-garden/releases) |
+| [UDS](https://github.com/chovy7519/uds-showcase) | Web 3D urban spatial workbench with in-browser DWG parsing, massing drafts & A/B mobility replay | [Showcase](https://github.com/chovy7519/uds-showcase) · Three.js · TS |
+| [Logistics Platform](https://github.com/chovy7519/logistics-platform-showcase) | Urban logistics network calculation & visualization platform: editable baseline, road-graph siting & scenario simulator | [Showcase](https://github.com/chovy7519/logistics-platform-showcase) · [Live Demo](https://city-logistics-platform.app.workbuddy.host/) |
+| [Terra Atlas](https://github.com/chovy7519/terra-atlas-showcase) | Grand strategy sandbox combining GDD, Web 3D Core Circle MVP, PCG pipeline & Godot 4 target | [Showcase](https://github.com/chovy7519/terra-atlas-showcase) · Three.js · Godot |
+| [Nordic Winter Archipelago](https://github.com/chovy7519/nordic-winter-archipelago-showcase) | Stylized Nordic winter archipelago 3D town with deterministic PCG, 4 lighting moods & Winter Journal | [Showcase](https://github.com/chovy7519/nordic-winter-archipelago-showcase) · Three.js |
+| [Tennis 3D Master](https://github.com/chovy7519/tennis-3d-master-showcase) | High-frame-rate WebGL 3D tennis game with custom kinematics physics, 52-week tour loop & procedural Web Audio | [Showcase](https://github.com/chovy7519/tennis-3d-master-showcase) · [Live Demo](https://tennis-3d-master.vercel.app) |
+| [Huajian Memory Garden](https://github.com/chovy7519/huajian-memory-garden-showcase) | Local-first Chinese miniature garden 3D interactive space for planting words, photos & moods inside flowers | [Showcase](https://github.com/chovy7519/huajian-memory-garden-showcase) · [Releases](https://github.com/chovy7519/huajian-memory-garden-showcase/releases) |
 
-## More Public Projects & Tools
+## Open-Source Projects & Tools (Public)
 
 | Category | Project | Description |
 | --- | --- | --- |
@@ -41,7 +41,7 @@ I focus on turning complex real-world workflows—especially in **spatial intell
 - [endfield-city-ao-archive](https://github.com/chovy7519/endfield-city-ao-archive) — AO architectural archive image generation Skill with computational-vision graphics
 - [art-viewing-taste-profile](https://github.com/chovy7519/art-viewing-taste-profile) — Exhibition photo recognition & evidence-based aesthetic taste profile workflow
 
-> Additional internal prototypes (AI wardrobe assistant, local context/memory ledger, Godot arcade tennis, etc.) are maintained in private repositories; case studies are available upon request.
+> Additional prototypes (AI wardrobe assistant, local context/memory ledger, Godot arcade tennis, etc.) are maintained in private repositories; walkthroughs are available upon request.
 
 ---
 
