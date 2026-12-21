@@ -8,40 +8,47 @@ I focus on turning complex real-world workflows—especially in **spatial intell
 
 ---
 
-## Featured Flagship Projects *(Showcases — source repos private)*
+## Featured Flagship Projects
 
 | Project | What it demonstrates | Stack / Links |
 | --- | --- | --- |
-| [UDS](https://github.com/chovy7519/uds-showcase) | Web 3D urban spatial workbench with in-browser DWG parsing, massing drafts & A/B mobility replay | [Showcase](https://github.com/chovy7519/uds-showcase) · Three.js · TS |
-| [Logistics Platform](https://github.com/chovy7519/logistics-platform-showcase) | Urban logistics network calculation & visualization platform: editable baseline, road-graph siting & scenario simulator | [Showcase](https://github.com/chovy7519/logistics-platform-showcase) · [Live Demo](https://city-logistics-platform.app.workbuddy.host/) |
-| [Terra Atlas](https://github.com/chovy7519/terra-atlas-showcase) | Grand strategy sandbox combining GDD, Web 3D Core Circle MVP, PCG pipeline & Godot 4 target | [Showcase](https://github.com/chovy7519/terra-atlas-showcase) · Three.js · Godot |
-| [Nordic Winter Archipelago](https://github.com/chovy7519/nordic-winter-archipelago-showcase) | Stylized Nordic winter archipelago 3D town with deterministic PCG, 4 lighting moods & Winter Journal | [Showcase](https://github.com/chovy7519/nordic-winter-archipelago-showcase) · Three.js |
-| [Tennis 3D Master](https://github.com/chovy7519/tennis-3d-master-showcase) | High-frame-rate WebGL 3D tennis game with custom kinematics physics, 52-week tour loop & procedural Web Audio | [Showcase](https://github.com/chovy7519/tennis-3d-master-showcase) · [Live Demo](https://tennis-3d-master.vercel.app) |
-| [Huajian Memory Garden](https://github.com/chovy7519/huajian-memory-garden-showcase) | Local-first Chinese miniature garden 3D interactive space for planting words, photos & moods inside flowers | [Showcase](https://github.com/chovy7519/huajian-memory-garden-showcase) · [Releases](https://github.com/chovy7519/huajian-memory-garden-showcase/releases) |
+| [UDS](https://github.com/chovy7519/uds-showcase) *(Showcase)* | Web 3D urban spatial workbench with in-browser DWG parsing, massing drafts & A/B mobility replay *(source private)* | [Showcase](https://github.com/chovy7519/uds-showcase) · Three.js · TS |
+| [Logistics Platform](https://github.com/chovy7519/logistics-platform-showcase) *(Showcase)* | Urban logistics network calculation & visualization platform: editable baseline, road-graph siting & simulator *(source private)* | [Showcase](https://github.com/chovy7519/logistics-platform-showcase) · [Live Demo](https://city-logistics-platform.app.workbuddy.host/) |
+| [WorldCraft](https://github.com/chovy7519/worldcraft) *(Open Source)* | Natural-language & PCG procedural 3D city studio with editable road topology, parcels & mountain village study | [Source](https://github.com/chovy7519/worldcraft) · PCG · Three.js |
+| [Terra Atlas](https://github.com/chovy7519/terra-atlas-showcase) *(Showcase)* | Grand strategy sandbox combining GDD, Web 3D Core Circle MVP, PCG pipeline & Godot 4 target *(source private)* | [Showcase](https://github.com/chovy7519/terra-atlas-showcase) · Three.js · Godot |
+| [Nordic Winter Archipelago](https://github.com/chovy7519/nordic-winter-archipelago-showcase) *(Showcase)* | Stylized Nordic winter archipelago 3D town with deterministic PCG, 4 lighting moods & Winter Journal *(source private)* | [Showcase](https://github.com/chovy7519/nordic-winter-archipelago-showcase) · Three.js |
+| [Tennis 3D Master](https://github.com/chovy7519/tennis-3d-master-showcase) *(Showcase)* | High-frame-rate WebGL 3D tennis game with custom kinematics physics, 52-week tour loop & Web Audio *(source private)* | [Showcase](https://github.com/chovy7519/tennis-3d-master-showcase) · [Live Demo](https://tennis-3d-master.vercel.app) |
+| [Huajian Memory Garden](https://github.com/chovy7519/huajian-memory-garden-showcase) *(Showcase)* | Local-first Chinese miniature garden 3D interactive space for planting words, photos & moods inside flowers *(source private)* | [Showcase](https://github.com/chovy7519/huajian-memory-garden-showcase) · [Releases](https://github.com/chovy7519/huajian-memory-garden-showcase/releases) |
+
+## Additional 3D Worlds & Cultural Showcases *(source private)*
+
+| Project | Description | Links |
+| --- | --- | --- |
+| [MYRIAD-02-Altay](https://github.com/chovy7519/altay-world-showcase) | `26×24 km` continuous real-geography open world powered by Three.js WebGPU, TSL & deterministic PCG | [Showcase](https://github.com/chovy7519/altay-world-showcase) |
+| [Personal Art Palace · 光庭美术馆](https://github.com/chovy7519/personal-art-palace-showcase) | Local-first 3D courtyard art museum with 5 galleries, safe-slot framing & versioned ZIP backup | [Showcase](https://github.com/chovy7519/personal-art-palace-showcase) |
+| [山水有道 · Shanshui Youdao](https://github.com/chovy7519/shanshui-youdao-showcase) | Pure-code WebGL2 3D hiking & classical poetry H5 with tri-style ink shaders along 4 Zhedong trails | [Showcase](https://github.com/chovy7519/shanshui-youdao-showcase) |
 
 ## Open-Source Projects & Tools (Public)
 
 | Category | Project | Description |
 | --- | --- | --- |
 | **Spatial / PCG** | [PCG City Explainer](https://github.com/chovy7519/pcg-city-explainer) | 3D tilt-shift procedural city sandbox with exploded-layer storytelling & MP4 export (MIT) |
-| **Spatial / PCG** | [WorldCraft (hy4)](https://github.com/chovy7519/worldcraft-hy4) | Natural-language procedural 3D city-block editor (iterated from [worldcraft](https://github.com/chovy7519/worldcraft)) |
+| **Spatial / PCG** | [WorldCraft (hy4)](https://github.com/chovy7519/worldcraft-hy4) | Natural-language procedural 3D city-block editor powered by Three.js & TypeScript |
 | **Spatial / GIS** | [UrbanAI-Kit](https://github.com/chovy7519/urban-ai-kit) | AI tool suite for urban planning workflows: OSM/DXF conversion, POI access & AIGC Q&A |
 | **Spatial / GIS** | [Photo Geolocator](https://github.com/chovy7519/photo-geolocator) | Batch EXIF/GPS photo locator on Tianditu maps for urban fieldwork |
-| **Interactive Web** | [Cinematic Lingo](https://github.com/chovy7519/cinematic-lingo) | Interactive visual dictionary of film camera language with live spatial camera lab (V0.4) |
-| **Design Tool** | [Cover Studio](https://github.com/chovy7519/cover-studio) | Zero-dependency HTML5 Canvas studio for exporting 3:4 / 9:16 / 16:9 covers |
-| **Design System** | [UI Style Gallery](https://github.com/chovy7519/ui-style-gallery) | Interactive showcase of 21 UI styles (Glassmorphism, Brutalism, Y2K, Guochao, etc.) |
 | **3D / Creative** | [Shengxi Miniature Map](https://github.com/chovy7519/shengxi-miniature-map) | Deterministic Three.js miniature city map with material batching |
 | **3D / Creative** | [Cozy Island Three.js](https://github.com/chovy7519/cozy-island-threejs) | Stylized low-poly island scene study with procedural lighting |
-| **AI Evaluation** | [Prompt Bench](https://github.com/chovy7519/prompt-bench) | Prompt comparison workspace ([Live Demo](https://chovy7519.github.io/prompt-bench/)) |
-| **UI Prototype** | [Art Gallery App UI](https://github.com/chovy7519/art-gallery-app-UI) | Gallery browsing and image-memory mobile UI prototype |
+| **Product / Tool** | [Cinematic Lingo](https://github.com/chovy7519/cinematic-lingo) | Interactive visual dictionary of film camera language with live spatial camera lab (V0.4) |
+| **Product / Tool** | [Cover Studio](https://github.com/chovy7519/cover-studio) | Zero-dependency HTML5 Canvas studio for exporting 3:4 / 9:16 / 16:9 covers |
+| **Product / Tool** | [UI Style Gallery](https://github.com/chovy7519/ui-style-gallery) | Interactive showcase of 21 UI styles (Glassmorphism, Brutalism, Y2K, Guochao, etc.) |
+| **Product / Tool** | [Prompt Bench](https://github.com/chovy7519/prompt-bench) | Prompt comparison workspace ([Live Demo](https://chovy7519.github.io/prompt-bench/)) |
 
 ## Agent Skills & Workflows (Public)
 
+- [mj-worldbuilding-director](https://github.com/chovy7519/mj-worldbuilding-director) — Spatial worldbuilding & Midjourney 8.2 production prompt director Skill
 - [pcg-city-explainer](https://github.com/chovy7519/pcg-city-explainer) — Procedural 3D city visualization & explainer video Agent Skill
 - [endfield-city-ao-archive](https://github.com/chovy7519/endfield-city-ao-archive) — AO architectural archive image generation Skill with computational-vision graphics
 - [art-viewing-taste-profile](https://github.com/chovy7519/art-viewing-taste-profile) — Exhibition photo recognition & evidence-based aesthetic taste profile workflow
-
-> Additional prototypes (AI wardrobe assistant, local context/memory ledger, Godot arcade tennis, etc.) are maintained in private repositories; walkthroughs are available upon request.
 
 ---
 
@@ -58,7 +65,7 @@ Currently open to opportunities in **Shanghai, Suzhou, and Hangzhou**.
 ```text
 AI / Agent : Codex, Claude Code, Gemini, Agent Skills, Prompt Workflows, RAG, Structured Tool Calling
 Product    : Scenario Mapping, Workflow Design, MVP Scoping, Review & Trust Boundaries
-Frontend   : TypeScript, JavaScript, React, Next.js, Vite, Tailwind CSS, Three.js / WebGL2, Godot, HTML5 Canvas
+Frontend   : TypeScript, JavaScript, React, Next.js, Vite, Tailwind CSS, Three.js / WebGPU / WebGL2, Godot, HTML5 Canvas
 Design     : Urban Design, GIS/CAD, Rhino/SketchUp, Photoshop, Illustrator, InDesign
 ```
 
