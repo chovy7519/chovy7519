@@ -4,7 +4,7 @@ AI Product Designer / AI Native Product Manager, with a background in urban desi
 
 I focus on turning complex real-world workflows—especially in **spatial intelligence**, **interactive 3D worlds**, **creative tools**, and **multimodal AI**—into runnable, reviewable, and trustworthy prototypes.
 
-**中文简介**：谢菲尔德大学城市设计硕士，AIGC 美术设计师，同济设计集团 AI 专班核心成员。聚焦 AI 产品设计、空间智能（Spatial Intelligence）、Agent Workflow 与 AI Coding，擅长把专业业务场景拆解为可验证的产品原型。
+**中文简介**：谢菲尔德大学城市设计硕士，AIGC 美术设计师，同济设计集团 AI 专班成员。聚焦 AI 产品设计、空间智能（Spatial Intelligence）、Agent Workflow 与 AI Coding，擅长把专业业务场景拆解为可验证的产品原型。
 
 ---
 
